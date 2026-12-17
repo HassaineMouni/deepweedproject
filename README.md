@@ -4,7 +4,8 @@ Pipeline complet de reconnaissance de formes, des images brutes jusqu'à l'appli
 
 **UMBB, Master 2 I2A, module Reconnaissance de formes, 2026-2027**
 
-**Groupe :** Hassaine MOUNI, Hamdi AMIRA, Sabrina BENKAMACHE
+**Groupe :** Hassaine MOUNI G4, Hamdi AMIRA G4, Sabrina BENKAMACHE G1
+
 
 ## Vue d'ensemble
 
